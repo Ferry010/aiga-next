@@ -3,6 +3,7 @@ import Link from "next/link";
 import { AnimatedSection } from "@/components/AnimatedSection";
 import Panel from "@/components/Panel";
 import CourseProgress from "@/components/CourseProgress";
+import LessonPreview from "@/components/LessonPreview";
 import SectionNav from "@/components/SectionNav";
 import ProgramAccordion from "@/components/ProgramAccordion";
 import BookingBox from "@/components/BookingBox";
@@ -92,8 +93,8 @@ export default function TrainingClient() {
               <a href="#offerte" className="btn-neon inline-flex items-center justify-center px-7 py-3.5 text-[0.9375rem] font-semibold">
                 Vraag een offerte aan
               </a>
-              <a href="#programma" className="text-[0.9375rem] font-semibold text-primary hover:underline">
-                Bekijk het programma
+              <a href="#les" className="text-[0.9375rem] font-semibold text-primary hover:underline">
+                Bekijk een echte les
               </a>
             </div>
             <p className="mt-3 text-sm text-muted-foreground">Reactie binnen één werkdag, geen verplichtingen.</p>
@@ -113,6 +114,18 @@ export default function TrainingClient() {
               </div>
             ))}
           </dl>
+        </div>
+      </section>
+
+      {/* Show, don't tell: one real lesson, as a participant sees it */}
+      <section id="les" className="scroll-mt-32 pb-4 pt-6 sm:pt-10">
+        <div className={container}>
+          <SectionTitle intro="Een echte les uit module 3, precies zoals je team hem ziet. Korte video, ondertiteld, met de samenvatting eronder. Daarna vinkt iemand hem af en gaat door naar de volgende.">
+            Zo ziet een les eruit
+          </SectionTitle>
+          <div className="mt-8">
+            <LessonPreview />
+          </div>
         </div>
       </section>
 

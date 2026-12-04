@@ -108,5 +108,6 @@ export const HEROES = {
   aiGeletterdheidTraining: { title: "AI-geletterdheid training.", accent: "Voor iedereen die al met AI werkt." },
   aiTrainingBedrijven: { title: "Je betaalt al voor AI-tools.", accent: "Maar weet je welke data je team erin stopt?" },
   aiTools: { title: "Welke AI-tools vallen onder de EU AI Act?" },
+  inHetKort: { title: "AI gaat snel. Niemand heeft je mensen bijgepraat.", accent: "Dat ligt niet aan hen.", aside: { src: "/assets/ferry-stage.jpg", kind: "photo" } },
   blackfriday: { title: "Black Friday: train je team in AI.", accent: "Elke deelnemer krijgt het boek erbij.", aside: { src: "/assets/boek-brand-humanizing.jpg", kind: "book" } },
 } satisfies Record<string, OgHero>;

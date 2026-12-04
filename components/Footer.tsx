@@ -4,6 +4,7 @@ const footerLinks = [
   { to: "/training", label: "Teamtraining" },
   { to: "/masterclass", label: "Masterclass" },
   { to: "/kenniscentrum", label: "Kenniscentrum" },
+  { to: "/in-het-kort", label: "AIGA in het kort" },
   { to: "/over-aiga", label: "Over AIGA" },
   { to: "/contact", label: "Contact" },
   { to: "/faq", label: "FAQ" },
